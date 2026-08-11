@@ -1,0 +1,37 @@
+[
+  {
+    "id": 17,
+    "image": [
+      "Seattle_mean_sea_level_pressure-2021-02-03T10.png",
+      "Seattle_total_column_water_vapour-2021-02-03T10.png",
+      "Seattle_total_cloud_cover-2021-02-03T10.png",
+      "Seattle_total_precipitation_6hr-2021-02-03T10.png",
+      "Seattle_10m_u_component_of_wind-2021-02-03T10.png",
+      "Seattle_10m_v_component_of_wind-2021-02-03T10.png"
+    ],
+    "daily_forecast": [
+      {
+        "date": "20210203",
+        "keywords": ["low_pressure", "Precipitation", "strong_wind"],
+        "keyword_groups": ["Pressure_System", "Event", "wind"]
+      },
+      {
+        "date": "20210204",
+        "keywords": ["Precipitation"],
+        "keyword_groups": ["Event"]
+      },
+      {"date": "20210205", "keywords": [], "keyword_groups": []},
+      {"date": "20210206", "keywords": [], "keyword_groups": []}
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Analyze these fields and generate a four-day forecast."
+      },
+      {
+        "from": "gpt",
+        "value": "<<20210203, Wednesday>> Report: Low pressure brings rain and strong winds.\n<<20210204, Thursday>> Report: Showers continue."
+      }
+    ]
+  }
+]

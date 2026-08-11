@@ -1,0 +1,23 @@
+[
+  {
+    "id": 17,
+    "image": [
+      "Seattle_mean_sea_level_pressure-2022-02-03T10.png",
+      "Seattle_total_column_water_vapour-2022-02-03T10.png",
+      "Seattle_total_cloud_cover-2022-02-03T10.png",
+      "Seattle_total_precipitation_6hr-2022-02-03T10.png",
+      "Seattle_10m_u_component_of_wind-2022-02-03T10.png",
+      "Seattle_10m_v_component_of_wind-2022-02-03T10.png"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "Analyze the figures and generate a four-day forecast."
+      },
+      {
+        "from": "gpt",
+        "value": "<<20220203, Thursday>> Report: Low pressure brings rain and strong winds."
+      }
+    ]
+  }
+]

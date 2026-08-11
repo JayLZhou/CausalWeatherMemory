@@ -1,0 +1,10 @@
+{
+  "Seattle": {
+    "region": "pacific_northwest",
+    "regimes": ["maritime"]
+  },
+  "Los_Angeles": {
+    "region": "southern_california",
+    "regimes": ["coastal", "mediterranean"]
+  }
+}

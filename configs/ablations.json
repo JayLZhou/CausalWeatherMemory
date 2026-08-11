@@ -1,0 +1,43 @@
+{
+  "full": {},
+  "w/o_conjunctive_gates": {
+    "conjunctive_gates": false
+  },
+  "w/o_condition_gates": {
+    "condition_gates": false
+  },
+  "w/o_auditor": {
+    "auditor": false,
+    "counterevidence": false
+  },
+  "w/o_counterevidence": {
+    "counterevidence": false
+  },
+  "w/o_episodic_memory": {
+    "episodic_memory": false
+  },
+  "w/o_dynamic_working_memory": {
+    "dynamic_expansion": false
+  },
+  "w/o_temporal_decay": {
+    "temporal_decay": false
+  },
+  "w/o_interventional_memory_guidance": {
+    "interventional_memory_guidance": false
+  },
+  "w/o_hierarchical_episode_retrieval": {
+    "hierarchical_episode_retrieval": false
+  },
+  "w/o_claim_motif_retrieval": {
+    "claim_motif_retrieval": false
+  },
+  "w/o_causal_mechanism_retrieval": {
+    "causal_mechanism_retrieval": false
+  },
+  "w/o_causal_claim_grounding": {
+    "causal_claim_grounding": false
+  },
+  "w/o_signed_episodic_memory": {
+    "signed_episodic_memory": false
+  }
+}

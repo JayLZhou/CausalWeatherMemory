@@ -1,0 +1,36 @@
+{
+  "Pressure_System": {
+    "high_pressure": ["High Pressure"],
+    "low_pressure": ["Low Pressure", "Low Pressure System", "upper low"]
+  },
+  "Temperature": {
+    "hot_temperature": ["warming", "warmer temperatures", "Hot"],
+    "cool_temperature": ["Colder", "Cool", "falling temperatures"],
+    "moderate_temperature": ["normal temperatures", "mild temperatures"]
+  },
+  "wind": {
+    "strong_wind": ["strong winds", "gusts", "Gusty", "increasing winds"],
+    "light_wind": ["Breezy", "Winds will decrease", "winds will diminish"]
+  },
+  "Wind_Flow_System": {
+    "Onshore": ["Onshore Flow"],
+    "Offshore": ["Offshore Flow"]
+  },
+  "Frontal_System": {
+    "Cold_Front": ["Cold Front"],
+    "Warm_Front": ["Warm Front"]
+  },
+  "Synoptic_Feature": {
+    "Ridge": ["Ridge"],
+    "Trough": ["Trough"]
+  },
+  "Humidity": {
+    "dry_air": ["low humidity", "Dry", "Drier"],
+    "moist_air": ["high humidity", "moist", "humid", "wet"]
+  },
+  "Event": {
+    "Precipitation": ["Precipitation", "Rain", "Rainfall", "Showers"],
+    "Snow": ["Flurries", "Snow", "Snowfall", "Snow Showers"],
+    "Storm": ["Storm", "Thunderstorm", "Hurricane", "cyclone"]
+  }
+}

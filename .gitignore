@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
+# Generated research artifacts and long-running benchmark state
+work/
+outputs/
+logs/
+.cwm_job_state/
+*.jsonl
+
+# WeatherSyn datasets and model weights
+WSInstruct/
+processpng_synoptic_small/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
